@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Przykładowa Strona</title>
+<style>
+    /* zmiene*/
+    :root{
+        --primary:#949393d3;
+        --secondary: #000000;
+        --redius: 50px;
+    }
+    /*style*/
+    body{
+        margin: 0;
+        font-family: Arial, sans-serif;
+        
+        background: lab(0% 0 0);
+        color: #ffffff;
+    }
+    /*footer*/
+    footer{ background: #000000;
+        color: #ffffffaf;
+        text-align: center;
+        padding: 20px;
+
+    }
+    .hero{
+        padding:80px 30px;
+        text-align: center;
+        background: linear-gradient(#ffffff,#000000);
+    }
+    .hero h2{
+        font-size: 35px;
+        margin-bottom: 10px;
+    }
+    .hero p{
+        font-size: 18px;
+        opacity: 0.8;
+    }
+    /*header+menu*/
+    header{
+        position: sticky;
+        top: 0;
+        background: rgb(255, 255, 255);
+        padding: 15px 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 5px solid var(--secondary);
+        z-index: 10;
+    }
+    header h1{
+        margin: 0;
+        color: #5f5e00;
+
+    }
+    header h1:hover{
+        margin: 0;
+        color: #021f5f;
+        transform: scale(1.20);
+    }
+    nav a{
+        margin-left: 20px;
+        text-decoration: none;
+        color: #333;
+        font-weight: bold;
+    }
+    nav a:hover{
+        color: var(--primary);
+    }
+    /*karty tekstu*/
+    .card{
+        background: rgb(87, 86, 86);
+        padding:25px ;
+        border-radius: var(--redius);
+        box-shadow: 0px ;
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+
+    }
+    .cards{
+        padding: 50px 30px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+        gap: 25px;
+    }
+    .card:hover{
+      transform: translate(-6px);
+       box-shadow: 0px 4px 10px rgba(8, 0, 126, 0.507);
+       transform: scale(1.10)
+    }
+    .card h3{
+      margin-top: 0;
+      
+    }
+    .card img{
+        max-width: 200px;
+    }
+    img{
+        width: 200px;
+        height: auto;
+    }
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+     
+    }
+    
+</style>
+</head>     
+<body>
+<header>        
+  <h1>Turystyka</h1>
+  <nav>
+    <a href="#">Start</a>
+    <a href="#">O nas</a>
+    <a href="#">Kontakt</a>
+    <a href="#">Ważne</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Poznań</h2>
+  <p>fajna miejscowość dla odpoczynku, jest dużo atrakcij</p>
+  <button onclick="jasny()"">zmień ścionke</button>
+<button onclick="ciemny()">zmień z powrotem</button>
+</section>
+
+<section class="cards">
+  <div class="card">
+    <h3>Puszcza Zielonka</h3>
+    <img src="p3.png" alt="zielionka" ></img>
+    <p>fajna miejscowosc</p>
+  </div>
+
+  <div class="card">
+    <h3>Wielkopolski Park Narodowy</h3>
+    <img src="park.jpg" alt="">
+    <p>swierze powietsze</p>
+  </div>
+
+  <div class="card">
+    <h3>Jeziora niedaleko Poznania</h3>
+    <img src="jez.jpg" alt="">
+    <p></p>
+  </div>
+
+  <div class="card">
+    <h3>Gniezno i Ostrów Lednicki</h3>
+    <img src="ost.jpg" alt="">
+    <p></p>
+  </div>
+  <div class="card">
+    <h3>Biskupin</h3>
+    <img src="bis.jpg" alt="">
+    <p></p>
+  </div>
+</section>
+
+<footer>
+  strona Bobrovskiego Artoma
+</footer>
+<script>
+    function jasny(){
+        document.body.style.fontFamily="Impact"
+document.body.style.color="red"
+    }
+    function ciemny(){
+document.body.style.fontFamily=" sans-serif"
+document.body.style.color="rgb(255, 255, 255)-"
+    }
+    </script>
+
+</body>
+</html>
